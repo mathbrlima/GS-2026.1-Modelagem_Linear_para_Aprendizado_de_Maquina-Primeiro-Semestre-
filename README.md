@@ -1,0 +1,1 @@
+# GS-2026.1-Modelagem_Linear_para_Aprendizado_de_M-quina-Primeiro-Semestre-
